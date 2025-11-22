@@ -1,0 +1,8 @@
+# Ignore environment files containing secrets
+".env" 
+".env" 
+.env 
+.env 
+node_modules/ 
+__pycache__/ 
+*.pyc 
